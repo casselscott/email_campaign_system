@@ -1,0 +1,13 @@
+streamlit
+streamlit-option-menu
+pandas
+jinja2
+python-dotenv
+email-validator
+tenacity
+schedule
+plotly
+sqlalchemy
+alembic
+redis
+celery

@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Database
+campaigns.db
+
+# Logs
+logs/
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Mac Files
+.DS_Store
